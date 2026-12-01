@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Typing Speed Racer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header>
+    <h1>Typing Speed <span>Racer</span></h1>
+    <p class="sub">Type the words. Move the car. Beat your best.</p>
+  </header>
+
+  <section class="stats">
+    <div class="stat"><label>Time</label><strong id="time">60</strong></div>
+    <div class="stat"><label>WPM</label><strong id="wpm">0</strong></div>
+    <div class="stat"><label>Accuracy</label><strong id="acc">100%</strong></div>
+    <div class="stat"><label>Best</label><strong id="best">0</strong></div>
+  </section>
+
+  <section class="track">
+    <div class="lane">
+      <div class="finish"></div>
+      <div class="car" id="car">
+        <div class="body"></div><div class="cabin"></div>
+        <div class="wheel w1"></div><div class="wheel w2"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="words" id="words"></section>
+
+  <input id="input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Start typing to begin...">
+
+  <button id="restart">Restart</button>
+
+  <div class="overlay hidden" id="overlay">
+    <div class="card">
+      <h2>Race Over</h2>
+      <p class="big"><span id="finalWpm">0</span> WPM</p>
+      <p>Accuracy: <span id="finalAcc">0%</span></p>
+      <p id="newBest" class="hidden best-msg">New best score!</p>
+      <button id="again">Race Again</button>
+    </div>
+  </div>
+
+  <footer>Built by <a href="https://github.com/vikaskapuganti" target="_blank">Vikas Kapuganti</a></footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
